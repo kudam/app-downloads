@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>Paste Pantry</title>
+        <link>https://github.com/kudam/app-downloads/releases</link>
+        <description>Most recent updates to Paste Pantry.</description>
+        <language>en</language>
+        <item>
+            <title>Version 0.1.9</title>
+            <pubDate>Mon, 30 Nov 2026 07:44:46 +0000</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/kudam/app-downloads/releases/download/paste-pantry-v0.1.9/Paste-Pantry-0.1.9-10-arm64.dmg"
+                length="2534140"
+                type="application/octet-stream"
+                sparkle:edSignature="M74mhzXRt0ebzTahKkCzzyFwrT3EQpVanSlMb6thFjYcQ7AfgTwBh9f5Juy652Y8rAjKoLGgFOWe5u1yY0HjAw==" />
+        </item>
+    </channel>
+</rss>
