@@ -6,16 +6,16 @@
         <description>Most recent updates to Paste Pantry.</description>
         <language>en</language>
         <item>
-            <title>Version 0.1.9</title>
-            <pubDate>Mon, 30 Nov 2026 07:44:46 +0000</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+            <title>Version 0.1.10</title>
+            <pubDate>Mon, 30 Nov 2026 07:57:08 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/kudam/app-downloads/releases/download/paste-pantry-v0.1.9/Paste-Pantry-0.1.9-10-arm64.dmg"
-                length="2534140"
+                url="https://github.com/kudam/app-downloads/releases/download/paste-pantry-v0.1.10/Paste-Pantry-0.1.10-11-arm64.dmg"
+                length="2534202"
                 type="application/octet-stream"
-                sparkle:edSignature="M74mhzXRt0ebzTahKkCzzyFwrT3EQpVanSlMb6thFjYcQ7AfgTwBh9f5Juy652Y8rAjKoLGgFOWe5u1yY0HjAw==" />
+                sparkle:edSignature="3zhQ72jiATvBe80mJVBKbVQxXM4noh0+M/gjSHUmpL54h0pps669qpXhE2lQJXb8juKQ5Vtc8+ACEVbuiXUkDg==" />
         </item>
     </channel>
 </rss>
