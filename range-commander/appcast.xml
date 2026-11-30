@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>Range Commander</title>
+        <link>https://github.com/kudam/app-downloads/releases</link>
+        <description>Most recent updates to Range Commander.</description>
+        <language>en</language>
+        <item>
+            <title>Version 0.3.3</title>
+            <pubDate>Mon, 30 Nov 2026 07:43:41 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/kudam/app-downloads/releases/download/range-commander-v0.3.3/RangeCommander-0.3.3-11-arm64.dmg"
+                length="9576004"
+                type="application/octet-stream"
+                sparkle:edSignature="Oo0cfajCINV/4E9R7P41jsiQXCV5X4KlH9QDbOPdj8H+tNPZ4qzz4JO+3vPF7eLHUFng2bNPVbYPqHULUkLVBQ==" />
+        </item>
+    </channel>
+</rss>
