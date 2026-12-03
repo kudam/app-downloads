@@ -6,16 +6,16 @@
         <description>Most recent updates to Range Commander.</description>
         <language>en</language>
         <item>
-            <title>Version 0.3.6</title>
-            <pubDate>Mon, 30 Nov 2026 09:07:46 +0000</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
+            <title>Version 0.3.7</title>
+            <pubDate>Thu, 03 Dec 2026 18:34:13 +0000</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.3.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/kudam/app-downloads/releases/download/range-commander-v0.3.6/RangeCommander-0.3.6-14-arm64.dmg"
-                length="9529358"
+                url="https://github.com/kudam/app-downloads/releases/download/range-commander-v0.3.7/RangeCommander-0.3.7-15-arm64.dmg"
+                length="9887777"
                 type="application/octet-stream"
-                sparkle:edSignature="JVOVepupUhyPnqH8RYT3c+XesBuE0L1Ov2VLbHjSgHk1sav0vMJud5S46cEEhqZCqCj70/paMy9GKFCi79RBCg==" />
+                sparkle:edSignature="umQ6B4aSii7oTyJ2NmEvFjxT71MREtDgxIEYNxtFQDTkJSjrOSNtRlmnHkJrI2lcVe46srNdfC/XEmtDC6QnBQ==" />
         </item>
     </channel>
 </rss>
